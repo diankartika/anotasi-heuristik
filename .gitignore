@@ -1,0 +1,19 @@
+# Dependensi & hasil build
+node_modules/
+dist/
+
+# Variabel lingkungan (berisi kunci Supabase) — jangan di-commit
+.env
+.env.*
+!.env.example
+
+# Hasil ekspor & data anotasi (bisa berisi email anotator)
+*.csv
+exports/
+olahan/
+
+# Sistem & editor
+.DS_Store
+*.log
+.vscode/
+.idea/
